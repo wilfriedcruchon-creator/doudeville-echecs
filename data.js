@@ -24,6 +24,16 @@ const CLUB = {
 const ACTUALITES = [
   {
     date: "2026-11-29",
+    titre: "23e Rapide de Dieppe : rendez-vous le dimanche 6 décembre",
+    texte: "Le 23e Rapide de Dieppe, 3e étape du Challenge des parties rapides, aura lieu le **dimanche 6 décembre 2026** au Centre Oscar Niemeyer (10 allée des Ormes, Dieppe). Tournoi ouvert à tous, homologué FIDE, 9 rondes à la cadence de 12 min + 3 s, 500 € de prix. Première ronde à 9 h 30 précises.\n" +
+      "Inscription : 15 € pour les adultes, 10 € pour les jeunes de moins de 20 ans. Inscription obligatoire en ligne sur le site de l'Échiquier Dieppois ; places limitées à 70 joueurs.",
+    bandeau: "images/affiche-rapide-dieppe-2026.jpg",
+    bandeauAlt: "Affiche du 23e Rapide de Dieppe : dimanche 6 décembre 2026, première ronde à 9 h 30, tournoi ouvert à tous, 500 € de prix, Centre Oscar Niemeyer, 10 allée des Ormes à Dieppe, tournoi homologué FIDE",
+    lien: "https://l-echiquier-dieppois-5fe0df7b5aa75.assoconnect.com/collect/description/766456-l-23e-rapide-de-dieppe",
+    lienTexte: "Informations et inscription",
+  },
+  {
+    date: "2026-11-29",
     titre: "Régionale : victoire de Doudeville 2 face à Montivilliers 2",
     texte: "Ce dimanche 29 novembre, à Doudeville, victoire 4 à 1 de Doudeville 2 face à Montivilliers 2 en ronde 4 de la Régionale. **Elouan Gentet** (*1597*), **Louis Lecomte** (*1489*), **Wilfried Cruchon** (*1399*) et **Valentin Carre** (*1299*) l'emportent ; **Jacky Hebert** s'incline contre un adversaire ayant réalisé une très belle ouverture.\n" +
       "Prochain rendez-vous : le derby sous haute tension opposant Doudeville 1 à Doudeville 2, le dimanche 13 décembre ; une rencontre à ne pas manquer !",
