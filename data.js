@@ -24,6 +24,12 @@ const CLUB = {
 const ACTUALITES = [
   {
     date: "2026-11-29",
+    titre: "Régionale : victoire de Doudeville 2 face à Montivilliers 2",
+    texte: "Ce dimanche 29 novembre, à Doudeville, victoire 4 à 1 de Doudeville 2 face à Montivilliers 2 en ronde 4 de la Régionale. **Elouan Gentet** (*1597 Elo*), **Louis Lecomte** (*1489 Elo*), **Wilfried Cruchon** (*1399 Elo*) et **Valentin Carre** (*1299 Elo*, par forfait) l'emportent ; **Jacky Hebert** s'incline.",
+    photos: ["photo-17"],
+  },
+  {
+    date: "2026-11-29",
     titre: "Entraînement : notation algébrique et analyse",
     texte: "Ce samedi, c'était entraînement spécifique à la notation algébrique et à l'analyse.",
     photos: ["photo-15", "photo-16"],
@@ -158,6 +164,7 @@ const TOURNOIS = [
 /* Galerie photos. Pour ajouter une photo : déposer photo-XX.jpg et photo-XX-mini.jpg dans images/galerie/
    puis ajouter une ligne ci-dessous (la plus récente en premier). legende est facultative. */
 const GALERIE = [
+  { fichier: "photo-17", alt: "Des joueurs assis le long d'une grande table courbe, devant des échiquiers et des pendules, sourient à l'objectif avant le début des parties", legende: "Régionale, ronde 4 : Doudeville 2 - Montivilliers 2, salle de l'Hôtel de Ville de Doudeville (29 novembre 2026)." },
   { fichier: "photo-15", alt: "Un jeune joueur, vu de dos, devant un ordinateur portable affichant un échiquier, une feuille de partie posée à côté", legende: "Entraînement du samedi 28 novembre 2026 : notation algébrique et analyse." },
   { fichier: "photo-16", alt: "Deux jeunes joueurs notent leurs coups sur leur feuille de partie devant un échiquier et une pendule, dans la salle d'entraînement", legende: "Entraînement du samedi 28 novembre 2026 : notation algébrique et analyse." },
   { fichier: "photo-11", alt: "Un jeune joueur réfléchit la main sur la joue devant son échiquier, au milieu des autres joueurs de la salle", legende: "Championnat de Seine-Maritime Jeunes, Gonfreville-l'Orcher (14 et 15 novembre 2026)." },
