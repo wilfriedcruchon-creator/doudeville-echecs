@@ -25,7 +25,7 @@ const ACTUALITES = [
   {
     date: "2026-11-29",
     titre: "Régionale : victoire de Doudeville 2 face à Montivilliers 2",
-    texte: "Ce dimanche 29 novembre, à Doudeville, victoire 4 à 1 de Doudeville 2 face à Montivilliers 2 en ronde 4 de la Régionale. **Elouan Gentet** (*1597 Elo*), **Louis Lecomte** (*1489 Elo*), **Wilfried Cruchon** (*1399 Elo*) et **Valentin Carre** (*1299 Elo*, par forfait) l'emportent ; **Jacky Hebert** s'incline.",
+    texte: "Ce dimanche 29 novembre, à Doudeville, victoire 4 à 1 de Doudeville 2 face à Montivilliers 2 en ronde 4 de la Régionale. **Elouan Gentet** (*1597 Elo*), **Louis Lecomte** (*1489 Elo*), **Wilfried Cruchon** (*1399 Elo*) et **Valentin Carre** (*1299 Elo*) l'emportent ; **Jacky Hebert** s'incline.",
     photos: ["photo-17"],
   },
   {
