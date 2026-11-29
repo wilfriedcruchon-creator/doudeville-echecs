@@ -23,6 +23,12 @@ const CLUB = {
    Toute photo d'actualité doit aussi figurer dans GALERIE ci-dessous. */
 const ACTUALITES = [
   {
+    date: "2026-11-29",
+    titre: "Entraînement : notation algébrique et analyse",
+    texte: "Ce samedi, c'était entraînement spécifique à la notation algébrique et à l'analyse.",
+    photos: ["photo-15", "photo-16"],
+  },
+  {
     date: "2026-11-23",
     titre: "Coupe Loubatière : trois rondes disputées par Doudeville à Gonfreville l'Orcher",
     texte: "Ce dimanche 22 novembre, Doudeville disputait à Gonfreville l'Orcher les trois premières rondes de la phase départementale de la *Coupe Jean-Claude Loubatière* (groupe Orcher la Tour, 18 équipes). Une journée difficile face à des équipes plus fortes sur le papier : trois défaites 1 à 3, mais des parties disputées et de belles victoires individuelles.\n" +
@@ -152,6 +158,8 @@ const TOURNOIS = [
 /* Galerie photos. Pour ajouter une photo : déposer photo-XX.jpg et photo-XX-mini.jpg dans images/galerie/
    puis ajouter une ligne ci-dessous (la plus récente en premier). legende est facultative. */
 const GALERIE = [
+  { fichier: "photo-15", alt: "Un jeune joueur, vu de dos, devant un ordinateur portable affichant un échiquier, une feuille de partie posée à côté", legende: "Entraînement du samedi 28 novembre 2026 : notation algébrique et analyse." },
+  { fichier: "photo-16", alt: "Deux jeunes joueurs notent leurs coups sur leur feuille de partie devant un échiquier et une pendule, dans la salle d'entraînement", legende: "Entraînement du samedi 28 novembre 2026 : notation algébrique et analyse." },
   { fichier: "photo-11", alt: "Un jeune joueur réfléchit la main sur la joue devant son échiquier, au milieu des autres joueurs de la salle", legende: "Championnat de Seine-Maritime Jeunes, Gonfreville-l'Orcher (14 et 15 novembre 2026)." },
   { fichier: "photo-12", alt: "Un jeune joueur déplace une pièce sur un échiquier, avec les pendules numériques allumées, dans une rangée de parties en cours", legende: "Championnat de Seine-Maritime Jeunes, Gonfreville-l'Orcher (14 et 15 novembre 2026)." },
   { fichier: "photo-13", alt: "Portrait d'un jeune joueur à lunettes concentré qui s'apprête à déplacer une pièce", legende: "Championnat de Seine-Maritime Jeunes, Gonfreville-l'Orcher (14 et 15 novembre 2026)." },
