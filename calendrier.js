@@ -1,5 +1,5 @@
 /* Fichier généré automatiquement par scripts/update_calendrier.py — ne pas modifier à la main. */
-/* Dernière mise à jour : 10/11/2026 13:57 */
+/* Dernière mise à jour : 30/11/2026 08:07 */
 const RONDES = [
  {
   "n": 1,
@@ -257,7 +257,11 @@ const RESULTATS = {
  "3-Gonfreville 4-Échiquier Dieppois 3": "2-3",
  "3-Gonfreville 5-Sotteville 3": "1-4",
  "3-Montivilliers 1-Doudeville 2": "4-1",
- "3-Montivilliers 2-Doudeville 1": "0-5"
+ "3-Montivilliers 2-Doudeville 1": "0-5",
+ "4-Doudeville 2-Montivilliers 2": "4-1",
+ "4-Sotteville 3-Montivilliers 1": "3-2",
+ "4-Échiquier Dieppois 3-Gonfreville 5": "4-0",
+ "4-Échiquier Dieppois 4-Gonfreville 4": "1-4"
 };
 const CLASSEMENT = {
  "groupe": "Régionale Normandie, groupe D",
@@ -266,41 +270,59 @@ const CLASSEMENT = {
   {
    "pl": 1,
    "nom": "Sotteville 3",
-   "pts": 9,
-   "j": 3,
-   "d": 10,
-   "p": 12,
-   "c": 2
+   "pts": 12,
+   "j": 4,
+   "d": 11,
+   "p": 15,
+   "c": 4
   },
   {
    "pl": 2,
    "nom": "Montivilliers 1",
-   "pts": 9,
-   "j": 3,
-   "d": 7,
-   "p": 11,
-   "c": 4
-  },
-  {
-   "pl": 3,
-   "nom": "Gonfreville 5",
-   "pts": 7,
-   "j": 3,
-   "d": 1,
-   "p": 8,
+   "pts": 10,
+   "j": 4,
+   "d": 6,
+   "p": 13,
    "c": 7
   },
   {
-   "pl": 4,
+   "pl": 3,
    "nom": "Échiquier Dieppois 3",
-   "pts": 6,
-   "j": 2,
-   "d": 3,
-   "p": 6,
+   "pts": 9,
+   "j": 3,
+   "d": 7,
+   "p": 10,
    "c": 3
   },
   {
+   "pl": 4,
+   "nom": "Gonfreville 5",
+   "pts": 8,
+   "j": 4,
+   "d": -3,
+   "p": 8,
+   "c": 11
+  },
+  {
    "pl": 5,
+   "nom": "Gonfreville 4",
+   "pts": 7,
+   "j": 4,
+   "d": -1,
+   "p": 9,
+   "c": 10
+  },
+  {
+   "pl": 6,
+   "nom": "Doudeville 2",
+   "pts": 7,
+   "j": 4,
+   "d": -3,
+   "p": 8,
+   "c": 11
+  },
+  {
+   "pl": 7,
    "nom": "Doudeville 1",
    "pts": 5,
    "j": 3,
@@ -309,41 +331,23 @@ const CLASSEMENT = {
    "c": 6
   },
   {
-   "pl": 6,
-   "nom": "Gonfreville 4",
-   "pts": 4,
-   "j": 3,
-   "d": -4,
-   "p": 5,
-   "c": 9
-  },
-  {
-   "pl": 7,
-   "nom": "Doudeville 2",
-   "pts": 4,
-   "j": 3,
-   "d": -6,
-   "p": 4,
-   "c": 10
-  },
-  {
    "pl": 8,
    "nom": "Échiquier Dieppois 4",
-   "pts": 2,
-   "j": 2,
-   "d": -6,
-   "p": 1,
-   "c": 7
+   "pts": 3,
+   "j": 3,
+   "d": -9,
+   "p": 2,
+   "c": 11
   },
   {
    "pl": 9,
    "nom": "Montivilliers 2",
-   "pts": 2,
-   "j": 2,
-   "d": -8,
-   "p": 1,
-   "c": 9
+   "pts": 3,
+   "j": 3,
+   "d": -11,
+   "p": 2,
+   "c": 13
   }
  ]
 };
-const MAJ = "2026-11-10";
+const MAJ = "2026-11-30";
