@@ -140,6 +140,24 @@ const ACTUALITES = [
 /* Champs facultatifs : cadence, info, details (liste), image, lien */
 const TOURNOIS = [
   {
+    date: "2026-12-06",
+    titre: "23e Rapide de Dieppe",
+    lieu: "Centre Oscar Niemeyer, 10 allée des Ormes, Dieppe",
+    cadence: "12 min + 3 s/coup",
+    details: [
+      "9 rondes, système suisse",
+      "Tournoi ouvert à tous, homologué FIDE et FFE",
+      "1re ronde à 9 h 30 précises",
+      "500 € de prix",
+      "Inscription : 15 € (adultes), 10 € (jeunes de moins de 20 ans)",
+      "Inscription obligatoire en ligne, places limitées à 70 joueurs",
+      "Compte pour le Challenge des parties rapides (3e étape)",
+    ],
+    organisateur: "Organisé par l'Échiquier Dieppois",
+    lien: "https://l-echiquier-dieppois-5fe0df7b5aa75.assoconnect.com/collect/description/766456-l-23e-rapide-de-dieppe",
+    image: "images/affiche-rapide-dieppe-2026.jpg",
+  },
+  {
     date: "2026-11-14",
     dateFin: "2026-11-15",
     titre: "Championnat de Seine-Maritime Jeunes",
