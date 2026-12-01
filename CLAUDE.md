@@ -14,6 +14,7 @@ L'utilisateur est le webmaster bénévole du club ; il me confie les mises à jo
 
 ## Mises à jour automatiques (GitHub Actions)
 - `maj-calendrier.yml` : calendrier, résultats ET classement du groupe (`CLASSEMENT` dans `calendrier.js`, lu sur `Equipes.aspx?Groupe=2635`, affiché une seule fois sur la page Résultats ; si la page du classement est illisible, l'ancien est conservé) depuis la FFE (toutes les 3 h du samedi au lundi, une fois par jour du mardi au vendredi).
+- **Elo : ne reprendre QUE ceux affichés sur le site de la FFE (échecs.asso.fr), jamais ceux de la FIDE** : ce sont eux qui font foi pour les matchs (consigne de l'utilisateur, 02/12/2026). La FFE rattrape la FIDE avec retard (par ordre alphabétique des noms) ; ne pas anticiper en publiant des valeurs FIDE.
 - `maj-elo.yml` : le lundi, met à jour UNIQUEMENT `elo`, `eloRapide`, `eloBlitz` des licences déjà présentes dans LICENCIES. La liste des joueurs reste manuelle.
 - Les scripts (`scripts/`) n'utilisent que la bibliothèque standard Python et réessaient 3 fois si le site de la FFE est lent. Un échec isolé est sans gravité : le prochain passage rattrape.
 
