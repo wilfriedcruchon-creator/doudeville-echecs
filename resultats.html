@@ -45,6 +45,7 @@
     <button aria-pressed="false" data-f="tous">Tout le groupe</button>
   </div>
   <div id="liste"></div>
+  <div id="jeunes"></div>
   <p class="legend">Source : <a href="https://www.echecs.asso.fr/EquipesCalendrier.aspx?Ref=2635&Saison=3000" rel="noopener">calendrier officiel FFE</a> · Mis à jour le <span id="maj"></span></p>
 </div></main>
 <script src="data.js"></script>
@@ -64,7 +65,15 @@ document.getElementById("bilans").innerHTML = EQUIPES.map(e => {
       ? `<div class="chiffres">${c(s.v, "victoire" + (s.v > 1 ? "s" : ""), "win")}${c(s.n, "nul" + (s.n > 1 ? "s" : ""), "draw")}${c(s.d, "défaite" + (s.d > 1 ? "s" : ""), "loss")}</div>
          <p class="meta">${s.joues} match${s.joues > 1 ? "s" : ""} joué${s.joues > 1 ? "s" : ""}</p>`
       : `<p class="meta">Aucun match joué pour le moment.</p>`) + composition(e, true) + `</div>`;
-}).join("");
+}).join("") + (typeof JEUNES !== "undefined" && JEUNES && JEUNES.rondes.length ? (() => {
+  const s = stats(matchsEquipe(JEUNES.nom, JEUNES.rondes, resultatsJeunes()));
+  const c = (x, l, cls) => `<div><b class="${cls}">${x}</b><span>${l}</span></div>`;
+  return `<div class="card"><h3>Doudeville Jeunes</h3><div class="meta">${esc(JEUNES.competition)}</div>` +
+    (s.joues
+      ? `<div class="chiffres">${c(s.v, "victoire" + (s.v > 1 ? "s" : ""), "win")}${c(s.n, "nul" + (s.n > 1 ? "s" : ""), "draw")}${c(s.d, "défaite" + (s.d > 1 ? "s" : ""), "loss")}</div>
+         <p class="meta">${s.joues} match${s.joues > 1 ? "s" : ""} joué${s.joues > 1 ? "s" : ""}</p>`
+      : `<p class="meta">Aucun match joué pour le moment.</p>`) + `</div>`;
+})() : "");
 
 /* Classement du groupe (une seule table pour Doudeville 1 et 2), lu sur le site de la FFE */
 (function () {
@@ -79,8 +88,8 @@ document.getElementById("bilans").innerHTML = EQUIPES.map(e => {
     <p class="legend"><span class="swatch"></span>Équipes de Doudeville · Pts : points de match · Pour / Contre : parties gagnées / perdues · Source : <a href="${esc(CLASSEMENT.source)}" rel="noopener">classement officiel FFE</a> · Mis à jour le <span>${fmtDate(MAJ)}</span></p>`;
 })();
 
-function ligne(r, m) {
-  const s = scoreNum(RESULTATS[cle(r, m)]);
+function ligne(r, m, res = RESULTATS) {
+  const s = scoreNum(res[cle(r, m)]);
   let cls = "", mark = "";
   const nous = /Doudeville/.test(m[0]) ? 0 : /Doudeville/.test(m[1]) ? 1 : -1;
   if (s && nous >= 0 && !(/Doudeville/.test(m[0]) && /Doudeville/.test(m[1]))) {
@@ -89,7 +98,7 @@ function ligne(r, m) {
     mark = `<span class="issue ${a > b ? "win" : a < b ? "loss" : "draw"}">${a > b ? "Victoire" : a < b ? "Défaite" : "Nul"}</span>`;
   }
   const gras = (txt, i) => s && s[i] > s[1 - i] ? `<strong>${esc(txt)}</strong>` : esc(txt);
-  return `<tr class="${cls}"><td>${gras(m[0], 0)}</td><td class="sc">${s ? fmtScore(RESULTATS[cle(r, m)]) : "–"}${mark}</td><td>${gras(m[1], 1)}</td><td>${esc(m[2])}</td></tr>`;
+  return `<tr class="${cls}"><td>${gras(m[0], 0)}</td><td class="sc">${s ? fmtScore(res[cle(r, m)]) : "–"}${mark}</td><td>${gras(m[1], 1)}</td><td>${esc(m[2])}</td></tr>`;
 }
 
 function afficher(filtre) {
@@ -109,6 +118,21 @@ function afficher(filtre) {
       <tbody>${ms.map(m => ligne(r, m)).join("")}</tbody></table></div>`;
   }).join("");
 }
+
+/* Résultats de l'équipe jeunes (Nationale III Jeunes) */
+(function () {
+  const box = document.getElementById("jeunes");
+  if (typeof JEUNES === "undefined" || !JEUNES || !JEUNES.rondes.length) return;
+  const res = resultatsJeunes();
+  const jouees = JEUNES.rondes.map(r => ({ ...r, matchs: r.matchs.filter(m => club(m) && scoreNum(res[cle(r, m)])) }))
+    .filter(r => r.matchs.length).sort((a, b) => b.n - a.n);
+  if (!jouees.length) return;
+  box.innerHTML = `<h2 style="margin-top:36px">Équipe jeunes</h2><p class="meta" style="color:var(--muted);margin-top:-6px">${esc(JEUNES.competition)}</p>` +
+    jouees.map(r => `<h3>Ronde ${r.n} <span class="meta" style="font-weight:400;color:var(--muted);font-size:15px">· ${cap(fmtDate(r.date, true))}</span></h3>
+      <div class="table-scroll"><table><thead><tr><th>Blancs</th><th style="text-align:center">Score</th><th>Noirs</th><th>Lieu</th></tr></thead>
+      <tbody>${r.matchs.map(m => ligne(r, m, res)).join("")}</tbody></table></div>`).join("") +
+    `<p class="legend">Source : <a href="${esc(JEUNES.source)}" rel="noopener">calendrier officiel FFE</a>${provisoireJeunes() ? " · Scores provisoires communiqués par le club, en attente de leur publication par la FFE" : ""}</p>`;
+})();
 
 const boutons = [...document.querySelectorAll("#tabs button")];
 boutons.forEach(b => b.onclick = () => {

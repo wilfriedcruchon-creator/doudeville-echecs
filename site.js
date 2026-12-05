@@ -67,6 +67,14 @@ function matchsEquipe(nom, rondes = RONDES, resultats = RESULTATS) {
     };
   });
 }
+/* Résultats de l'équipe jeunes : scores FFE, complétés par les scores provisoires du club (JEUNES_PROVISOIRE) tant que la FFE ne les a pas saisis */
+function resultatsJeunes() {
+  return { ...(typeof JEUNES_PROVISOIRE !== "undefined" ? JEUNES_PROVISOIRE : {}), ...JEUNES.resultats };
+}
+function provisoireJeunes() {
+  const ffe = JEUNES.resultats, prov = typeof JEUNES_PROVISOIRE !== "undefined" ? JEUNES_PROVISOIRE : {};
+  return Object.keys(prov).some(k => !scoreNum(ffe[k]));
+}
 /* Score FFE "2.5-1.5" -> [2.5, 1.5], ou null s'il n'y a pas (encore) de résultat lisible */
 function scoreNum(res) {
   const s = (res || "").split("-").map(x => parseFloat(x.replace(",", ".")));

@@ -70,7 +70,7 @@ const items = EQUIPES.map(e => ({ label: e.nom, fn: () => equipe(e) }));
 if (typeof JEUNES !== "undefined" && JEUNES && JEUNES.rondes.length)
   items.push({ label: "Doudeville Jeunes", fn: () => equipe(
     { nom: "Doudeville", categorie: "Jeunes", competition: JEUNES.competition, source: JEUNES.source },
-    matchsEquipe(JEUNES.nom, JEUNES.rondes, JEUNES.resultats)) });
+    matchsEquipe(JEUNES.nom, JEUNES.rondes, resultatsJeunes())) });
 items.push({ label: "Championnat départemental", fn: trophee });
 items.forEach((it, i) => {
   const b = document.createElement("button");
