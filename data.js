@@ -389,7 +389,7 @@ const EQUIPES = [
     categorie: "Seniors",
     competition: "Régionale Normandie — Groupe D",
     source: "https://www.echecs.asso.fr/EquipesCalendrier.aspx?Ref=2635&Saison=3000",
-    joueurs: ["V08998", "V57495", "Z69185", "N57705", "U50918", "T05907", "V57496", "N07004", "C51779"],
+    joueurs: ["V08998", "V57495", "Z69185", "N57705", "U50918", "T05907", "V57496", "N07004", "C51779", "X72710"],
     capitaine: "N07004",
   },
   {
