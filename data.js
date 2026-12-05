@@ -23,6 +23,16 @@ const CLUB = {
    Toute photo d'actualité doit aussi figurer dans GALERIE ci-dessous. */
 const ACTUALITES = [
   {
+    date: "2026-12-05",
+    titre: "National 3 Jeunes à Bonsecours : deux victoires et un nul pour Doudeville",
+    texte: "L'équipe jeunes de Doudeville disputait le championnat de National 3 Jeunes, qui se tenait à Bonsecours.\n" +
+      "**Doudeville 6 - 2 Bonsecours.** Victoires d'**Axel**, **Vincenzo** et **Soan**.\n" +
+      "**Doudeville 4 - 4 Gournay.** Victoires de **Soan** et d'**Axel**.\n" +
+      "**Doudeville 5 - 3 Sotteville.** Victoires d'**Elouan** et de **Vincenzo**, et 1 point d'**Axel**.\n" +
+      "Très bonne performance de l'équipe, dans une bonne entente : un très bon groupe !",
+    photos: ["photo-18", "photo-19", "photo-20"],
+  },
+  {
     date: "2026-11-29",
     titre: "23e Rapide de Dieppe : rendez-vous le dimanche 6 décembre",
     texte: "Le 23e Rapide de Dieppe, 3e étape du Challenge des parties rapides, aura lieu le **dimanche 6 décembre 2026** au Centre Oscar Niemeyer (10 allée des Ormes, Dieppe). Tournoi ouvert à tous, homologué FIDE, 9 rondes à la cadence de 12 min + 3 s, 500 € de prix. Première ronde à 9 h 30 précises.\n" +
@@ -193,6 +203,9 @@ const TOURNOIS = [
 /* Galerie photos. Pour ajouter une photo : déposer photo-XX.jpg et photo-XX-mini.jpg dans images/galerie/
    puis ajouter une ligne ci-dessous (la plus récente en premier). legende est facultative. */
 const GALERIE = [
+  { fichier: "photo-18", alt: "Des jeunes joueurs de Doudeville et de Bonsecours face à face devant leurs échiquiers et leurs pendules, dans une salle aux grandes fenêtres", legende: "National 3 Jeunes, Bonsecours : Doudeville - Bonsecours." },
+  { fichier: "photo-19", alt: "Deux jeunes joueurs se serrent la main au-dessus d'un échiquier au début de la partie, entourés d'autres joueurs dans la salle", legende: "National 3 Jeunes, Bonsecours : Doudeville - Gournay." },
+  { fichier: "photo-20", alt: "Un jeune joueur de Doudeville réfléchit devant son échiquier, face à un adversaire de Sotteville-lès-Rouen vu de dos", legende: "National 3 Jeunes, Bonsecours : Doudeville - Sotteville-lès-Rouen." },
   { fichier: "photo-17", alt: "Des joueurs assis le long d'une grande table courbe, devant des échiquiers et des pendules, sourient à l'objectif avant le début des parties", legende: "Régionale, ronde 4 : Doudeville 2 - Montivilliers 2, salle de l'Hôtel de Ville de Doudeville (29 novembre 2026)." },
   { fichier: "photo-15", alt: "Un jeune joueur, vu de dos, devant un ordinateur portable affichant un échiquier, une feuille de partie posée à côté", legende: "Entraînement du samedi 28 novembre 2026 : notation algébrique et analyse." },
   { fichier: "photo-16", alt: "Deux jeunes joueurs notent leurs coups sur leur feuille de partie devant un échiquier et une pendule, dans la salle d'entraînement", legende: "Entraînement du samedi 28 novembre 2026 : notation algébrique et analyse." },
