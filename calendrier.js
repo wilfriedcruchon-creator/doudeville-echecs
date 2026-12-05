@@ -1,5 +1,5 @@
 /* Fichier généré automatiquement par scripts/update_calendrier.py — ne pas modifier à la main. */
-/* Dernière mise à jour : 30/11/2026 08:07 */
+/* Dernière mise à jour : 05/12/2026 19:17 */
 const RONDES = [
  {
   "n": 1,
@@ -350,4 +350,201 @@ const CLASSEMENT = {
   }
  ]
 };
-const MAJ = "2026-11-30";
+const MAJ = "2026-12-05";
+const JEUNES = {
+ "nom": "Doudeville",
+ "competition": "Nationale III Jeunes Haute-Normandie, groupe A",
+ "source": "https://www.echecs.asso.fr/Equipes.aspx?Groupe=1417",
+ "rondes": [
+  {
+   "n": 1,
+   "date": "2026-12-05",
+   "heure": "13:00",
+   "matchs": [
+    [
+     "Grand Quevilly",
+     "Montivilliers",
+     "Bonsecours"
+    ],
+    [
+     "Bonsecours",
+     "Doudeville",
+     "Bonsecours"
+    ],
+    [
+     "Gournay",
+     "Bihorel 2",
+     "Bonsecours"
+    ],
+    [
+     "Sotteville les Rouen",
+     "Bihorel 1",
+     "Bonsecours"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "date": "2026-12-05",
+   "heure": "14:30",
+   "matchs": [
+    [
+     "Montivilliers",
+     "Bihorel 1",
+     "Bonsecours"
+    ],
+    [
+     "Bihorel 2",
+     "Sotteville les Rouen",
+     "Bonsecours"
+    ],
+    [
+     "Doudeville",
+     "Gournay",
+     "Bonsecours"
+    ],
+    [
+     "Grand Quevilly",
+     "Bonsecours",
+     "Bonsecours"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "date": "2026-12-05",
+   "heure": "16:00",
+   "matchs": [
+    [
+     "Bonsecours",
+     "Montivilliers",
+     "Bonsecours"
+    ],
+    [
+     "Gournay",
+     "Grand Quevilly",
+     "Bonsecours"
+    ],
+    [
+     "Sotteville les Rouen",
+     "Doudeville",
+     "Bonsecours"
+    ],
+    [
+     "Bihorel 1",
+     "Bihorel 2",
+     "Bonsecours"
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "date": "2027-01-09",
+   "heure": "13:00",
+   "matchs": [
+    [
+     "Montivilliers",
+     "Bihorel 2",
+     "Grand Quevilly"
+    ],
+    [
+     "Doudeville",
+     "Bihorel 1",
+     "Grand Quevilly"
+    ],
+    [
+     "Grand Quevilly",
+     "Sotteville les Rouen",
+     "Grand Quevilly"
+    ],
+    [
+     "Bonsecours",
+     "Gournay",
+     "Grand Quevilly"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "date": "2027-01-09",
+   "heure": "14:30",
+   "matchs": [
+    [
+     "Gournay",
+     "Montivilliers",
+     "Grand Quevilly"
+    ],
+    [
+     "Sotteville les Rouen",
+     "Bonsecours",
+     "Grand Quevilly"
+    ],
+    [
+     "Bihorel 1",
+     "Grand Quevilly",
+     "Grand Quevilly"
+    ],
+    [
+     "Bihorel 2",
+     "Doudeville",
+     "Grand Quevilly"
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "date": "2027-02-06",
+   "heure": "13:00",
+   "matchs": [
+    [
+     "Montivilliers",
+     "Doudeville",
+     "Bonsecours"
+    ],
+    [
+     "Grand Quevilly",
+     "Bihorel 2",
+     "Bonsecours"
+    ],
+    [
+     "Bonsecours",
+     "Bihorel 1",
+     "Bonsecours"
+    ],
+    [
+     "Gournay",
+     "Sotteville les Rouen",
+     "Bonsecours"
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "date": "2027-02-06",
+   "heure": "14:30",
+   "matchs": [
+    [
+     "Sotteville les Rouen",
+     "Montivilliers",
+     "Bonsecours"
+    ],
+    [
+     "Bihorel 1",
+     "Gournay",
+     "Bonsecours"
+    ],
+    [
+     "Bihorel 2",
+     "Bonsecours",
+     "Bonsecours"
+    ],
+    [
+     "Doudeville",
+     "Grand Quevilly",
+     "Bonsecours"
+    ]
+   ]
+  }
+ ],
+ "resultats": {}
+};

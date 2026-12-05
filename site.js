@@ -54,8 +54,8 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const todayISO = () => new Date().toISOString().slice(0, 10);
 
 /* Matchs d'une équipe : [{ronde, date, heure, blancs, noirs, lieu, dom}] ou repos */
-function matchsEquipe(nom) {
-  return RONDES.map(r => {
+function matchsEquipe(nom, rondes = RONDES, resultats = RESULTATS) {
+  return rondes.map(r => {
     const m = r.matchs.find(x => x[0] === nom || x[1] === nom);
     if (!m) return { ronde: r.n, date: r.date, heure: r.heure, repos: true };
     return {
@@ -63,7 +63,7 @@ function matchsEquipe(nom) {
       blancs: m[0], noirs: m[1], lieu: m[2],
       dom: /^doudeville$/i.test(m[2].trim()),   // match joué à Doudeville (le lieu, pas la couleur)
       blancsNous: m[0] === nom,                  // l'équipe a les blancs : sert à orienter le score
-      res: RESULTATS[`${r.n}-${m[0]}-${m[1]}`] || "",
+      res: resultats[`${r.n}-${m[0]}-${m[1]}`] || "",
     };
   });
 }

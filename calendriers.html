@@ -46,8 +46,7 @@ function bilan(ms) {
   return `<p><strong>Bilan :</strong> ${v} victoire${v > 1 ? "s" : ""}, ${n} nul${n > 1 ? "s" : ""}, ${d} défaite${d > 1 ? "s" : ""} · parties ${fmtNum(pour)} – ${fmtNum(contre)}</p>`;
 }
 
-function equipe(e) {
-  const ms = matchsEquipe(e.nom);
+function equipe(e, ms = matchsEquipe(e.nom)) {
   view.innerHTML = `
     <h2>${esc(e.nom)} <span class="tag">${esc(e.categorie)}</span></h2>
     <p class="meta" style="color:var(--muted);margin-top:-6px">${esc(e.competition)}</p>
@@ -67,6 +66,11 @@ function trophee() {
 }
 
 const items = EQUIPES.map(e => ({ label: e.nom, fn: () => equipe(e) }));
+/* Équipe jeunes (Nationale III Jeunes) : calendrier séparé, lu sur la FFE (constante JEUNES de calendrier.js) */
+if (typeof JEUNES !== "undefined" && JEUNES && JEUNES.rondes.length)
+  items.push({ label: "Doudeville Jeunes", fn: () => equipe(
+    { nom: "Doudeville", categorie: "Jeunes", competition: JEUNES.competition, source: JEUNES.source },
+    matchsEquipe(JEUNES.nom, JEUNES.rondes, JEUNES.resultats)) });
 items.push({ label: "Championnat départemental", fn: trophee });
 items.forEach((it, i) => {
   const b = document.createElement("button");

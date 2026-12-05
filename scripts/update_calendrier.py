@@ -22,6 +22,12 @@ SOURCES = [
 CLASSEMENT_URL = "https://www.echecs.asso.fr/Equipes.aspx?Groupe=2635"
 CLASSEMENT_NOM = "Régionale Normandie, groupe D"
 SORTIE = Path(__file__).resolve().parent.parent / "calendrier.js"
+# Équipe jeunes : Nationale III Jeunes Haute-Normandie, groupe A. Données SÉPARÉES (constante JEUNES) pour ne pas
+# se mélanger au calendrier, aux résultats et au classement de la Régionale ; l'équipe s'appelle simplement « Doudeville ».
+JEUNES_URL = "https://www.echecs.asso.fr/EquipesCalendrier.aspx?Ref=1417&Saison=3000"
+JEUNES_SOURCE_PAGE = "https://www.echecs.asso.fr/Equipes.aspx?Groupe=1417"
+JEUNES_NOM = "Doudeville"
+JEUNES_COMPETITION = "Nationale III Jeunes Haute-Normandie, groupe A"
 
 LIEUX = {"SOTTEVILLE LES ROUEN": "Sotteville-lès-Rouen"}
 
@@ -95,10 +101,31 @@ def analyser_classement(page):
 def classement_precedent():
     """Reprend le classement déjà présent dans calendrier.js (utilisé si la page FFE du classement est illisible)."""
     try:
-        m = re.search(r"const CLASSEMENT = (.*?);\nconst MAJ", SORTIE.read_text(encoding="utf-8"), flags=re.S)
+        m = re.search(r"const CLASSEMENT = (.*?);\nconst (?:MAJ|JEUNES)", SORTIE.read_text(encoding="utf-8"), flags=re.S)
         return json.loads(m.group(1)) if m else None
     except (OSError, ValueError):
         return None
+
+
+def constante_precedente(nom):
+    """Reprend une constante JSON déjà présente dans calendrier.js (utilisée si la page FFE correspondante est illisible)."""
+    try:
+        m = re.search(r"const %s = (.*?);\n(?:const|$)" % nom, SORTIE.read_text(encoding="utf-8"), flags=re.S)
+        return json.loads(m.group(1)) if m else None
+    except (OSError, ValueError):
+        return None
+
+
+def jeunes():
+    """Calendrier et résultats de l'équipe jeunes ; en cas de lecture impossible, on garde l'ancien."""
+    try:
+        r, s = analyser(telecharger(JEUNES_URL))
+        if not r or any(x["date"] is None for x in r):
+            raise ValueError("calendrier jeunes introuvable")
+        return {"nom": JEUNES_NOM, "competition": JEUNES_COMPETITION, "source": JEUNES_SOURCE_PAGE, "rondes": r, "resultats": s}
+    except (OSError, ValueError) as e:
+        print(f"Calendrier jeunes non mis à jour ({e}).", file=sys.stderr)
+        return constante_precedente("JEUNES")
 
 
 def main():
@@ -119,6 +146,7 @@ def main():
         # Un classement illisible ne doit pas bloquer la mise à jour du calendrier : on garde l'ancien.
         print(f"Classement non mis à jour ({e}).", file=sys.stderr)
         classement = classement_precedent()
+    jeunes_data = jeunes()
     contenu = (
         "/* Fichier généré automatiquement par scripts/update_calendrier.py — ne pas modifier à la main. */\n"
         f"/* Dernière mise à jour : {datetime.now():%d/%m/%Y %H:%M} */\n"
@@ -126,6 +154,7 @@ def main():
         f"const RESULTATS = {json.dumps(resultats, ensure_ascii=False, indent=1)};\n"
         f"const CLASSEMENT = {json.dumps(classement, ensure_ascii=False, indent=1)};\n"
         f"const MAJ = {json.dumps(datetime.now().strftime('%Y-%m-%d'))};\n"
+        f"const JEUNES = {json.dumps(jeunes_data, ensure_ascii=False, indent=1)};\n"
     )
     ancien = SORTIE.read_text(encoding="utf-8") if SORTIE.exists() else ""
     # On ignore la ligne de date pour ne pas créer de modification si rien n'a changé.
