@@ -360,18 +360,23 @@ const CHALLENGE = {
 
 /* Trophée départemental 76 2026-2027 (comité départemental). Matchs par équipes de 4 joueurs, à 14 h 15, cadence 50 min + 10 s.
    Source : calendrier et règlement transmis par le comité. Lieux à ajouter (champ lieu) quand ils seront connus. */
+/* Trophée départemental 76, groupe A (10 équipes, 9 rondes). Calendrier de Doudeville recopié du site de la FFE (Equipes.aspx?Groupe=2158),
+   mis à jour À LA MAIN : match = [Blancs, Noirs] comme sur la FFE, lieu = salle du match. `reporte: true` (sans date) = ronde reportée. */
 const TROPHEE = {
   titre: "Trophée départemental 76 2026-2027",
-  infos: "Équipes de 4 joueurs · Matchs à 14 h 15 · Cadence : 50 min + 10 s par coup",
+  infos: "Groupe A · Équipes de 4 joueurs · Cadence : 50 min + 10 s par coup",
+  source: "https://www.echecs.asso.fr/Equipes.aspx?Groupe=2158",
+  maj: "2026-12-05",
   rondes: [
-    { ronde: "1", reporte: true }, /* reportée (initialement le 28/11/2026), nouvelle date non communiquée */
-    { ronde: "2", date: "2026-12-12" },
-    { ronde: "3", date: "2027-01-16" },
-    { ronde: "4", date: "2027-02-13" },
-    { ronde: "5", date: "2027-03-13" },
-    { ronde: "6", date: "2027-04-10" },
-    { ronde: "7", date: "2027-05-15" },
-    { ronde: "8", date: "2027-06-05" },
+    { ronde: "1", date: "2026-12-12", heure: "14:00", match: ["Petit Caux", "Doudeville"], lieu: "Petit Caux" },
+    { ronde: "2", date: "2027-01-16", heure: "14:00", match: ["Doudeville", "Bonsecours"], lieu: "Bonsecours" },
+    { ronde: "3", date: "2027-02-13", heure: "14:00", match: ["St-Etienne", "Doudeville"], lieu: "Doudeville" },
+    { ronde: "4", date: "2027-02-13", heure: "16:15", match: ["Doudeville", "Rouen 2"], lieu: "Doudeville" },
+    { ronde: "5", date: "2027-03-13", heure: "14:00", match: ["Doudeville", "Rouen 1"], lieu: "Doudeville" },
+    { ronde: "6", date: "2027-04-10", heure: "14:00", match: ["Rouen 3", "Doudeville"], lieu: "Doudeville" },
+    { ronde: "7", date: "2027-04-10", heure: "16:15", match: ["Doudeville", "Grand-Quevilly"], lieu: "Doudeville" },
+    { ronde: "8", date: "2027-05-15", heure: "14:00", match: ["Doudeville", "Sotteville 1"], lieu: "Sotteville" },
+    { ronde: "9", date: "2027-06-05", heure: "14:00", match: ["Sotteville 2", "Doudeville"], lieu: "Sotteville" },
   ],
 };
 

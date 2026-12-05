@@ -57,12 +57,15 @@ function equipe(e, ms = matchsEquipe(e.nom)) {
 
 /* Championnat départemental (équipe du club engagée au Trophée départemental 76) */
 function trophee() {
+  const ligneT = r => r.reporte
+    ? `<tr><td>${esc(r.ronde)}</td><td colspan="3"><strong>Reportée</strong> · <span class="meta" style="color:var(--muted)">nouvelle date à préciser</span></td></tr>`
+    : `<tr class="${/^doudeville$/i.test(r.lieu) ? "home " : ""}${r.date < todayISO() ? "past" : ""}"><td>${esc(r.ronde)}</td><td>${cap(fmtDate(r.date))} · ${esc(r.heure.replace(":", "h"))}</td>
+        <td>${esc(r.match[0])} – ${esc(r.match[1])}</td><td>${esc(r.lieu)}</td></tr>`;
   view.innerHTML = `
     <h2>${esc(TROPHEE.titre)}</h2>
     <p class="meta" style="color:var(--muted);margin-top:-6px">${esc(TROPHEE.infos)}</p>
-    <div class="table-scroll"><table><thead><tr><th>Ronde</th><th>Date</th><th>Lieu</th></tr></thead><tbody>${TROPHEE.rondes.map(r =>
-      `<tr class="${r.date && r.date < todayISO() ? "past" : ""}"><td>${esc(r.ronde)}</td><td>${r.reporte ? '<strong>Reportée</strong> · <span class="meta" style="color:var(--muted)">nouvelle date à préciser</span>' : cap(fmtDate(r.date, true)) + " · 14h15"}</td><td>${r.lieu ? esc(r.lieu) : '<span class="meta" style="color:var(--muted)">À préciser</span>'}</td></tr>`).join("")}</tbody></table></div>
-    <p class="legend">Les adversaires et les lieux seront ajoutés dès que le comité départemental les aura communiqués.</p>`;
+    <div class="table-scroll"><table><thead><tr><th>Ronde</th><th>Date</th><th>Match</th><th>Lieu</th></tr></thead><tbody>${TROPHEE.rondes.map(ligneT).join("")}</tbody></table></div>
+    <p class="legend"><span class="swatch"></span>Match à domicile · Source : <a href="${esc(TROPHEE.source)}" rel="noopener">calendrier officiel FFE</a> · Mis à jour le ${fmtDate(TROPHEE.maj)}</p>`;
 }
 
 const items = EQUIPES.map(e => ({ label: e.nom, fn: () => equipe(e) }));
