@@ -327,6 +327,10 @@ const ARCHIVES = {
   ],
 };
 
+/* Équipe jeunes (Nationale III Jeunes) : composition de l'équipe de 4 (numéros de licence ; nom, prénom et Elo viennent de LICENCIES).
+   Baudet Axel, Brault Vincenzo, Gentet Elouan, Gonthier Soan. */
+const JEUNES_JOUEURS = ["Z68428", "X72710", "Z50927", "T10588"];
+
 /* Équipe jeunes (Nationale III Jeunes) : résultats PROVISOIRES donnés par le club, en attendant leur saisie sur le site de la FFE.
    Clé : "ronde-Blancs-Noirs" (noms comme dans calendrier.js), valeur "points des Blancs-points des Noirs".
    Un score publié par la FFE remplace toujours celui-ci : supprimer une ligne quand la FFE a le score. */
