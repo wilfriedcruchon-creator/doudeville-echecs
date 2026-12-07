@@ -334,11 +334,7 @@ const JEUNES_JOUEURS = ["Z68428", "X72710", "Z50927", "T10588"];
 /* Équipe jeunes (Nationale III Jeunes) : résultats PROVISOIRES donnés par le club, en attendant leur saisie sur le site de la FFE.
    Clé : "ronde-Blancs-Noirs" (noms comme dans calendrier.js), valeur "points des Blancs-points des Noirs".
    Un score publié par la FFE remplace toujours celui-ci : supprimer une ligne quand la FFE a le score. */
-const JEUNES_PROVISOIRE = {
-  "1-Bonsecours-Doudeville": "2-6",          // Doudeville gagne 6-2 à Bonsecours
-  "2-Doudeville-Gournay": "4-4",             // nul 4-4
-  "3-Sotteville les Rouen-Doudeville": "3-5", // Doudeville gagne 5-3 à Sotteville
-};
+const JEUNES_PROVISOIRE = {};   // vide : la FFE a saisi les scores du 05/12/2026 (identiques) ; y remettre un score seulement en attendant la FFE
 
 /* Challenge des parties rapides 2026-2027.
    date (AAAA-MM-JJ) si le jour est connu, sinon quand (texte libre). confirme:false => "À confirmer" ; annule:true => "Annulé". */
