@@ -1,5 +1,5 @@
 /* Fichier généré automatiquement par scripts/update_calendrier.py — ne pas modifier à la main. */
-/* Dernière mise à jour : 07/12/2026 10:41 */
+/* Dernière mise à jour : 07/12/2026 17:41 */
 const RONDES = [
  {
   "n": 1,
@@ -555,6 +555,7 @@ const JEUNES = {
   "2-Bihorel 2-Sotteville les Rouen": "5-1",
   "2-Doudeville-Gournay": "4-4",
   "2-Grand Quevilly-Bonsecours": "5-3",
+  "3-Bonsecours-Montivilliers": "3-5",
   "3-Gournay-Grand Quevilly": "6-2",
   "3-Sotteville les Rouen-Doudeville": "3-5",
   "3-Bihorel 1-Bihorel 2": "6-2"
@@ -607,7 +608,7 @@ const JEUNES = {
   },
   {
    "pl": 6,
-   "nom": "Sotteville les Rouen",
+   "nom": "Montivilliers",
    "pts": 5,
    "j": 3,
    "d": -4,
@@ -616,21 +617,21 @@ const JEUNES = {
   },
   {
    "pl": 7,
-   "nom": "Bonsecours",
-   "pts": 2,
-   "j": 2,
-   "d": -6,
-   "p": 5,
-   "c": 11
+   "nom": "Sotteville les Rouen",
+   "pts": 5,
+   "j": 3,
+   "d": -4,
+   "p": 9,
+   "c": 13
   },
   {
    "pl": 8,
-   "nom": "Montivilliers",
-   "pts": 2,
-   "j": 2,
-   "d": -6,
-   "p": 4,
-   "c": 10
+   "nom": "Bonsecours",
+   "pts": 3,
+   "j": 3,
+   "d": -8,
+   "p": 8,
+   "c": 16
   }
  ]
 };
