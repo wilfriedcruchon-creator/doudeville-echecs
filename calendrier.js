@@ -1,5 +1,5 @@
 /* Fichier généré automatiquement par scripts/update_calendrier.py — ne pas modifier à la main. */
-/* Dernière mise à jour : 05/12/2026 19:17 */
+/* Dernière mise à jour : 07/12/2026 04:50 */
 const RONDES = [
  {
   "n": 1,
@@ -350,7 +350,7 @@ const CLASSEMENT = {
   }
  ]
 };
-const MAJ = "2026-12-05";
+const MAJ = "2026-12-07";
 const JEUNES = {
  "nom": "Doudeville",
  "competition": "Nationale III Jeunes Haute-Normandie, groupe A",
@@ -546,5 +546,17 @@ const JEUNES = {
    ]
   }
  ],
- "resultats": {}
+ "resultats": {
+  "1-Grand Quevilly-Montivilliers": "4-2",
+  "1-Bonsecours-Doudeville": "2-6",
+  "1-Gournay-Bihorel 2": "4-4",
+  "1-Sotteville les Rouen-Bihorel 1": "5-3",
+  "2-Montivilliers-Bihorel 1": "2-6",
+  "2-Bihorel 2-Sotteville les Rouen": "5-1",
+  "2-Doudeville-Gournay": "4-4",
+  "2-Grand Quevilly-Bonsecours": "5-3",
+  "3-Gournay-Grand Quevilly": "6-2",
+  "3-Sotteville les Rouen-Doudeville": "3-5",
+  "3-Bihorel 1-Bihorel 2": "6-2"
+ }
 };
