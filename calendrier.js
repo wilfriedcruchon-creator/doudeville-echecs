@@ -1,5 +1,5 @@
 /* Fichier généré automatiquement par scripts/update_calendrier.py — ne pas modifier à la main. */
-/* Dernière mise à jour : 07/12/2026 04:50 */
+/* Dernière mise à jour : 07/12/2026 10:41 */
 const RONDES = [
  {
   "n": 1,
@@ -558,5 +558,79 @@ const JEUNES = {
   "3-Gournay-Grand Quevilly": "6-2",
   "3-Sotteville les Rouen-Doudeville": "3-5",
   "3-Bihorel 1-Bihorel 2": "6-2"
- }
+ },
+ "classement": [
+  {
+   "pl": 1,
+   "nom": "Doudeville",
+   "pts": 8,
+   "j": 3,
+   "d": 6,
+   "p": 15,
+   "c": 9
+  },
+  {
+   "pl": 2,
+   "nom": "Bihorel 1",
+   "pts": 7,
+   "j": 3,
+   "d": 6,
+   "p": 15,
+   "c": 9
+  },
+  {
+   "pl": 3,
+   "nom": "Gournay",
+   "pts": 7,
+   "j": 3,
+   "d": 4,
+   "p": 14,
+   "c": 10
+  },
+  {
+   "pl": 4,
+   "nom": "Grand Quevilly",
+   "pts": 7,
+   "j": 3,
+   "d": 0,
+   "p": 11,
+   "c": 11
+  },
+  {
+   "pl": 5,
+   "nom": "Bihorel 2",
+   "pts": 6,
+   "j": 3,
+   "d": 0,
+   "p": 11,
+   "c": 11
+  },
+  {
+   "pl": 6,
+   "nom": "Sotteville les Rouen",
+   "pts": 5,
+   "j": 3,
+   "d": -4,
+   "p": 9,
+   "c": 13
+  },
+  {
+   "pl": 7,
+   "nom": "Bonsecours",
+   "pts": 2,
+   "j": 2,
+   "d": -6,
+   "p": 5,
+   "c": 11
+  },
+  {
+   "pl": 8,
+   "nom": "Montivilliers",
+   "pts": 2,
+   "j": 2,
+   "d": -6,
+   "p": 4,
+   "c": 10
+  }
+ ]
 };

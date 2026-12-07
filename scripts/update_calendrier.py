@@ -122,7 +122,13 @@ def jeunes():
         r, s = analyser(telecharger(JEUNES_URL))
         if not r or any(x["date"] is None for x in r):
             raise ValueError("calendrier jeunes introuvable")
-        return {"nom": JEUNES_NOM, "competition": JEUNES_COMPETITION, "source": JEUNES_SOURCE_PAGE, "rondes": r, "resultats": s}
+        res = {"nom": JEUNES_NOM, "competition": JEUNES_COMPETITION, "source": JEUNES_SOURCE_PAGE, "rondes": r, "resultats": s}
+        # Classement du groupe jeunes (même table que la Régionale) ; s'il est illisible, on garde l'ancien.
+        try:
+            res["classement"] = analyser_classement(telecharger(JEUNES_SOURCE_PAGE))
+        except Exception:
+            res["classement"] = (constante_precedente("JEUNES") or {}).get("classement", [])
+        return res
     except (OSError, ValueError) as e:
         print(f"Calendrier jeunes non mis à jour ({e}).", file=sys.stderr)
         return constante_precedente("JEUNES")

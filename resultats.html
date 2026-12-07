@@ -75,17 +75,20 @@ document.getElementById("bilans").innerHTML = EQUIPES.map(e => {
       : `<p class="meta">Aucun match joué pour le moment.</p>`) + (typeof JEUNES_JOUEURS !== "undefined" ? composition({ joueurs: JEUNES_JOUEURS }, true) : "") + `</div>`;
 })() : "");
 
-/* Classement du groupe (une seule table pour Doudeville 1 et 2), lu sur le site de la FFE */
+/* Classement d'un groupe, lu sur le site de la FFE */
+function tableClassement(equipes) {
+  const v = x => x === null || x === undefined ? "–" : fmtNum(x);
+  const lignes = [...equipes].sort((a, b) => (a.pl ?? 99) - (b.pl ?? 99)).map(e =>
+    `<tr class="${/Doudeville/.test(e.nom) ? "home" : ""}"><td>${v(e.pl)}</td><td>${/Doudeville/.test(e.nom) ? `<strong>${esc(e.nom)}</strong>` : esc(e.nom)}</td>
+      <td class="sc">${v(e.pts)}</td><td>${v(e.j)}</td><td>${v(e.p)}</td><td>${v(e.c)}</td><td>${v(e.d)}</td></tr>`).join("");
+  return `<div class="table-scroll"><table><thead><tr><th>Pl.</th><th>Équipe</th><th style="text-align:center">Pts</th><th>Matchs</th><th>Pour</th><th>Contre</th><th>Diff.</th></tr></thead><tbody>${lignes}</tbody></table></div>`;
+}
+const legendeClassement = source => `<p class="legend"><span class="swatch"></span>Équipes de Doudeville · Pts : points de match · Pour / Contre : parties gagnées / perdues · Source : <a href="${esc(source)}" rel="noopener">classement officiel FFE</a> · Mis à jour le <span>${fmtDate(MAJ)}</span></p>`;
 (function () {
   const box = document.getElementById("classement");
   if (typeof CLASSEMENT === "undefined" || !CLASSEMENT || !CLASSEMENT.equipes.length) return;
-  const v = x => x === null || x === undefined ? "–" : fmtNum(x);
-  const lignes = [...CLASSEMENT.equipes].sort((a, b) => (a.pl ?? 99) - (b.pl ?? 99)).map(e =>
-    `<tr class="${/Doudeville/.test(e.nom) ? "home" : ""}"><td>${v(e.pl)}</td><td>${/Doudeville/.test(e.nom) ? `<strong>${esc(e.nom)}</strong>` : esc(e.nom)}</td>
-      <td class="sc">${v(e.pts)}</td><td>${v(e.j)}</td><td>${v(e.p)}</td><td>${v(e.c)}</td><td>${v(e.d)}</td></tr>`).join("");
-  box.innerHTML = `<h2>Classement</h2><p class="meta" style="color:var(--muted);margin-top:-6px">${esc(CLASSEMENT.groupe)}</p>
-    <div class="table-scroll"><table><thead><tr><th>Pl.</th><th>Équipe</th><th style="text-align:center">Pts</th><th>Matchs</th><th>Pour</th><th>Contre</th><th>Diff.</th></tr></thead><tbody>${lignes}</tbody></table></div>
-    <p class="legend"><span class="swatch"></span>Équipes de Doudeville · Pts : points de match · Pour / Contre : parties gagnées / perdues · Source : <a href="${esc(CLASSEMENT.source)}" rel="noopener">classement officiel FFE</a> · Mis à jour le <span>${fmtDate(MAJ)}</span></p>`;
+  box.innerHTML = `<h2>Classement</h2><p class="meta" style="color:var(--muted);margin-top:-6px">${esc(CLASSEMENT.groupe)}</p>` +
+    tableClassement(CLASSEMENT.equipes) + legendeClassement(CLASSEMENT.source);
 })();
 
 function ligne(r, m, res = RESULTATS) {
@@ -128,6 +131,7 @@ function afficher(filtre) {
     .filter(r => r.matchs.length).sort((a, b) => b.n - a.n);
   if (!jouees.length) return;
   box.innerHTML = `<h2 style="margin-top:36px">Équipe jeunes</h2><p class="meta" style="color:var(--muted);margin-top:-6px">${esc(JEUNES.competition)}</p>` +
+    (JEUNES.classement && JEUNES.classement.length ? `<h3>Classement</h3>` + tableClassement(JEUNES.classement) + legendeClassement(JEUNES.source) : "") +
     jouees.map(r => `<h3>Ronde ${r.n} <span class="meta" style="font-weight:400;color:var(--muted);font-size:15px">· ${cap(fmtDate(r.date, true))}</span></h3>
       <div class="table-scroll"><table><thead><tr><th>Blancs</th><th style="text-align:center">Score</th><th>Noirs</th><th>Lieu</th></tr></thead>
       <tbody>${r.matchs.map(m => ligne(r, m, res)).join("")}</tbody></table></div>`).join("") +
