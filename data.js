@@ -308,6 +308,7 @@ const LICENCIES = [
   { nom: "Paillette", prenom: "Hubert", licence: "N07004", elo: "1491 F", eloRapide: "1460 N", eloBlitz: "1520 N" },
   { nom: "Palmero", prenom: "Ezio", licence: "T05929", elo: "1299 E", eloRapide: "799 E", eloBlitz: "799 E" },
   { nom: "Pointel", prenom: "David", licence: "W12660", elo: "1399 E", eloRapide: "1562 F", eloBlitz: "1399 E" },
+  { nom: "Sery", prenom: "Elvin", licence: "X76458", elo: "1422 F", eloRapide: "1494 F", eloBlitz: "1230 E" },
   { nom: "Tabouret", prenom: "Yann", licence: "T16723", elo: "1299 E", eloRapide: "999 E", eloBlitz: "999 E" },
   { nom: "Tronel", prenom: "Benoit", licence: "X82008", elo: "1299 E", eloRapide: "1199 E", eloBlitz: "999 E" },
   { nom: "Varin", prenom: "Herve", licence: "C51779", elo: "1648 F", eloRapide: "1870 N", eloBlitz: "1870 E" },
@@ -414,7 +415,7 @@ const EQUIPES = [
     categorie: "Seniors",
     competition: "Régionale Normandie — Groupe D",
     source: "https://www.echecs.asso.fr/EquipesCalendrier.aspx?Ref=2635&Saison=3000",
-    joueurs: ["Y16884", "Z50926", "Z50927", "X76478", "L08866", "T64839", "Z63856", "X82008", "T10595", "Z85352"],
+    joueurs: ["Y16884", "Z50926", "Z50927", "X76478", "L08866", "T64839", "Z63856", "X82008", "T10595", "Z85352", "X76458"],
     capitaine: "Y16884",
   },
 ];
