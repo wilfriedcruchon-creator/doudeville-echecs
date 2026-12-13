@@ -29,7 +29,7 @@ const ACTUALITES = [
       "Bonjour à tous,\n" +
       "La cinquième journée du championnat Régional a eu lieu aujourd'hui, dimanche, à la salle de la RPA de Doudeville, avec la rencontre des deux équipes de Doudeville : **Doudeville 1 contre Doudeville 2**.\n" +
       "Contre toute attente, c'est **Doudeville 2 qui remporte le match par 3 victoires à 2**.\n" +
-      "Si Kénan s'impose face à Elouan, Marc égalise grâce à sa victoire sur Nicolas. Puis nouvelle victoire du jeune Valentin contre Richard, et égalisation de Philippe face à Jean-François.\n" +
+      "Si Kénan s'impose face à Elouan, Marc égalise grâce à sa victoire sur Nicolas. Puis nouvelle victoire du jeune Valentin contre Richard, et égalisation de Philippe face à Jean François.\n" +
       "Il restait à Hervé et Elvin de conclure, et c'est finalement Elvin qui, après 3 heures de jeu, s'est imposé, donnant la victoire à son équipe Doudeville 2.\n" +
       "Bravo à tous pour cette belle rencontre, qui en promet d'autres !",
     photos: ["photo-21", "photo-22", "photo-23", "photo-24", "photo-25", "photo-26", "photo-27", "photo-28"],
