@@ -1,5 +1,5 @@
 /* Fichier généré automatiquement par scripts/update_calendrier.py — ne pas modifier à la main. */
-/* Dernière mise à jour : 07/12/2026 17:41 */
+/* Dernière mise à jour : 13/12/2026 20:28 */
 const RONDES = [
  {
   "n": 1,
@@ -261,7 +261,11 @@ const RESULTATS = {
  "4-Doudeville 2-Montivilliers 2": "4-1",
  "4-Sotteville 3-Montivilliers 1": "3-2",
  "4-Échiquier Dieppois 3-Gonfreville 5": "4-0",
- "4-Échiquier Dieppois 4-Gonfreville 4": "1-4"
+ "4-Échiquier Dieppois 4-Gonfreville 4": "1-4",
+ "5-Gonfreville 5-Échiquier Dieppois 4": "4-1",
+ "5-Montivilliers 1-Échiquier Dieppois 3": "2-2",
+ "5-Montivilliers 2-Sotteville 3": "0-5",
+ "5-Doudeville 1-Doudeville 2": "2-3"
 };
 const CLASSEMENT = {
  "groupe": "Régionale Normandie, groupe D",
@@ -270,41 +274,50 @@ const CLASSEMENT = {
   {
    "pl": 1,
    "nom": "Sotteville 3",
-   "pts": 12,
-   "j": 4,
-   "d": 11,
-   "p": 15,
+   "pts": 15,
+   "j": 5,
+   "d": 16,
+   "p": 20,
    "c": 4
   },
   {
    "pl": 2,
    "nom": "Montivilliers 1",
-   "pts": 10,
-   "j": 4,
+   "pts": 12,
+   "j": 5,
    "d": 6,
-   "p": 13,
-   "c": 7
+   "p": 15,
+   "c": 9
   },
   {
    "pl": 3,
    "nom": "Échiquier Dieppois 3",
-   "pts": 9,
-   "j": 3,
+   "pts": 11,
+   "j": 4,
    "d": 7,
-   "p": 10,
-   "c": 3
+   "p": 12,
+   "c": 5
   },
   {
    "pl": 4,
    "nom": "Gonfreville 5",
-   "pts": 8,
-   "j": 4,
-   "d": -3,
-   "p": 8,
-   "c": 11
+   "pts": 11,
+   "j": 5,
+   "d": 0,
+   "p": 12,
+   "c": 12
   },
   {
    "pl": 5,
+   "nom": "Doudeville 2",
+   "pts": 10,
+   "j": 5,
+   "d": -2,
+   "p": 11,
+   "c": 13
+  },
+  {
+   "pl": 6,
    "nom": "Gonfreville 4",
    "pts": 7,
    "j": 4,
@@ -313,44 +326,35 @@ const CLASSEMENT = {
    "c": 10
   },
   {
-   "pl": 6,
-   "nom": "Doudeville 2",
-   "pts": 7,
-   "j": 4,
-   "d": -3,
-   "p": 8,
-   "c": 11
-  },
-  {
    "pl": 7,
    "nom": "Doudeville 1",
-   "pts": 5,
-   "j": 3,
-   "d": 3,
-   "p": 9,
-   "c": 6
+   "pts": 6,
+   "j": 4,
+   "d": 2,
+   "p": 11,
+   "c": 9
   },
   {
    "pl": 8,
    "nom": "Échiquier Dieppois 4",
-   "pts": 3,
-   "j": 3,
-   "d": -9,
-   "p": 2,
-   "c": 11
+   "pts": 4,
+   "j": 4,
+   "d": -12,
+   "p": 3,
+   "c": 15
   },
   {
    "pl": 9,
    "nom": "Montivilliers 2",
-   "pts": 3,
-   "j": 3,
-   "d": -11,
+   "pts": 4,
+   "j": 4,
+   "d": -16,
    "p": 2,
-   "c": 13
+   "c": 18
   }
  ]
 };
-const MAJ = "2026-12-07";
+const MAJ = "2026-12-13";
 const JEUNES = {
  "nom": "Doudeville",
  "competition": "Nationale III Jeunes Haute-Normandie, groupe A",
