@@ -23,6 +23,18 @@ const CLUB = {
    Toute photo d'actualité doit aussi figurer dans GALERIE ci-dessous. */
 const ACTUALITES = [
   {
+    date: "2026-12-13",
+    titre: "Derby doudevillais : Doudeville 2 s'impose 3 à 2 face à Doudeville 1",
+    texte: "*Les mots du président Hubert Paillette suite au derby doudevillais :*\n" +
+      "Bonjour à tous,\n" +
+      "La cinquième journée du championnat Régional a eu lieu aujourd'hui, dimanche, à la salle de la RPA de Doudeville, avec la rencontre des deux équipes de Doudeville : **Doudeville 1 contre Doudeville 2**.\n" +
+      "Contre toute attente, c'est **Doudeville 2 qui remporte le match par 3 victoires à 2**.\n" +
+      "Si Kénan s'impose face à Elouan, Marc égalise grâce à sa victoire sur Nicolas. Puis nouvelle victoire du jeune Valentin contre Richard, et égalisation de Philippe face à Jean-François.\n" +
+      "Il restait à Hervé et Elvin de conclure, et c'est finalement Elvin qui, après 3 heures de jeu, s'est imposé, donnant la victoire à son équipe Doudeville 2.\n" +
+      "Bravo à tous pour cette belle rencontre, qui en promet d'autres !",
+    photos: ["photo-21", "photo-22", "photo-23", "photo-24", "photo-25", "photo-26", "photo-27", "photo-28"],
+  },
+  {
     date: "2026-12-05",
     titre: "National 3 Jeunes à Bonsecours : deux victoires et un nul pour Doudeville",
     texte: "L'équipe jeunes de Doudeville disputait le championnat de National 3 Jeunes, qui se tenait à Bonsecours.\n" +
@@ -203,6 +215,14 @@ const TOURNOIS = [
 /* Galerie photos. Pour ajouter une photo : déposer photo-XX.jpg et photo-XX-mini.jpg dans images/galerie/
    puis ajouter une ligne ci-dessous (la plus récente en premier). legende est facultative. */
 const GALERIE = [
+  { fichier: "photo-28", alt: "Plusieurs parties en cours dans la salle de la RPA : des joueurs de Doudeville concentrés devant leurs échiquiers", legende: "Championnat Régional, 5e journée : derby Doudeville 1 - Doudeville 2, salle de la RPA." },
+  { fichier: "photo-27", alt: "Des joueurs de Doudeville réfléchissent de chaque côté d'un échiquier, au cours du derby", legende: "Championnat Régional, 5e journée : derby Doudeville 1 - Doudeville 2, salle de la RPA." },
+  { fichier: "photo-26", alt: "Un joueur de Doudeville réfléchit, le menton dans la main, face à son adversaire en pull bordeaux ; des spectateurs observent la partie", legende: "Championnat Régional, 5e journée : derby Doudeville 1 - Doudeville 2, salle de la RPA." },
+  { fichier: "photo-25", alt: "Deux joueurs de Doudeville s'affrontent dans la salle de la RPA, au premier plan, les mains sous le menton", legende: "Championnat Régional, 5e journée : derby Doudeville 1 - Doudeville 2, salle de la RPA." },
+  { fichier: "photo-24", alt: "Un jeune joueur de Doudeville réfléchit à son coup, face à un adversaire vu de dos", legende: "Championnat Régional, 5e journée : derby Doudeville 1 - Doudeville 2, salle de la RPA." },
+  { fichier: "photo-23", alt: "Un joueur en pull bordeaux, la main sur le front, face à un adversaire en pull clair vu de dos", legende: "Championnat Régional, 5e journée : derby Doudeville 1 - Doudeville 2, salle de la RPA." },
+  { fichier: "photo-22", alt: "Deux joueurs en pleine réflexion, avec des spectateurs debout derrière eux", legende: "Championnat Régional, 5e journée : derby Doudeville 1 - Doudeville 2, salle de la RPA." },
+  { fichier: "photo-21", alt: "Un jeune joueur, bras croisés, observe l'échiquier face à un adversaire, la main sur la joue", legende: "Championnat Régional, 5e journée : derby Doudeville 1 - Doudeville 2, salle de la RPA." },
   { fichier: "photo-18", alt: "Des jeunes joueurs de Doudeville et de Bonsecours face à face devant leurs échiquiers et leurs pendules, dans une salle aux grandes fenêtres", legende: "National 3 Jeunes, Bonsecours : Doudeville - Bonsecours." },
   { fichier: "photo-19", alt: "Deux jeunes joueurs se serrent la main au-dessus d'un échiquier au début de la partie, entourés d'autres joueurs dans la salle", legende: "National 3 Jeunes, Bonsecours : Doudeville - Gournay." },
   { fichier: "photo-20", alt: "Un jeune joueur de Doudeville réfléchit devant son échiquier, face à un adversaire de Sotteville-lès-Rouen vu de dos", legende: "National 3 Jeunes, Bonsecours : Doudeville - Sotteville-lès-Rouen." },
