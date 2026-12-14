@@ -383,9 +383,9 @@ const TROPHEE = {
   titre: "Trophée départemental 76 2026-2027",
   infos: "Groupe A · Équipes de 4 joueurs · Cadence : 50 min + 10 s par coup",
   source: "https://www.echecs.asso.fr/Equipes.aspx?Groupe=2158",
-  maj: "2026-12-05",
+  maj: "2026-12-14",
   rondes: [
-    { ronde: "1", date: "2026-12-12", heure: "14:00", match: ["Petit Caux", "Doudeville"], lieu: "Petit Caux" },
+    { ronde: "1", date: "2026-12-12", heure: "14:00", match: ["Petit Caux", "Doudeville"], lieu: "Petit Caux", score: "2-1" },
     { ronde: "2", date: "2027-01-16", heure: "14:00", match: ["Doudeville", "Bonsecours"], lieu: "Bonsecours" },
     { ronde: "3", date: "2027-02-13", heure: "14:00", match: ["St-Etienne", "Doudeville"], lieu: "Doudeville" },
     { ronde: "4", date: "2027-02-13", heure: "16:15", match: ["Doudeville", "Rouen 2"], lieu: "Doudeville" },
